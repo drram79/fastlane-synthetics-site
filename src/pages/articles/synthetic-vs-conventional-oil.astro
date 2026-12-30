@@ -9,8 +9,10 @@ const pageDescription =
 ---
 
 <Layout title={pageTitle} description={pageDescription}>
-  <main class="min-h-screen bg-slate-100 text-slate-900">
+  <div class="min-h-screen bg-slate-100 text-slate-900">
     <SiteHeader currentPath="/articles" />
+
+    <main>
 
     <section class="border-b border-slate-200 bg-white">
       <div class="mx-auto max-w-5xl px-6 py-16 md:px-8 md:py-20">
@@ -395,5 +397,6 @@ const pageDescription =
         </div>
       </div>
     </section>
-  </main>
+    </main>
+  </div>
 </Layout>

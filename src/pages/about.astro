@@ -7,8 +7,10 @@ import SiteHeader from '../components/SiteHeader.astro';
   title="About | Fastlane Synthetics"
   description="About Fastlane Synthetics, an independently owned AMSOIL dealership serving Georgia with nationwide shipping."
 >
-  <main class="min-h-screen bg-white text-slate-900">
+  <div class="min-h-screen bg-white text-slate-900">
     <SiteHeader currentPath="/about" />
+
+    <main>
 
     <section class="relative overflow-hidden bg-slate-900">
   <img src="/amsoilbackgroundabout.png"
@@ -125,5 +127,6 @@ import SiteHeader from '../components/SiteHeader.astro';
         </div>
       </div>
     </section>
-  </main>
+    </main>
+  </div>
 </Layout>

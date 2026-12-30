@@ -7,8 +7,10 @@ import SiteHeader from '../../components/SiteHeader.astro';
   title="What Type of Oil Is Best for My Car? | Fastlane Synthetics"
   description="A simple guide to choosing the right oil for your car, including viscosity, oil types, and how to narrow down the best fit."
 >
-  <main class="min-h-screen bg-white text-slate-900">
+  <div class="min-h-screen bg-white text-slate-900">
     <SiteHeader currentPath="/articles" />
+
+    <main>
 
     <section class="relative overflow-hidden bg-slate-900">
       <div class="absolute inset-0">
@@ -239,5 +241,6 @@ import SiteHeader from '../../components/SiteHeader.astro';
         </div>
       </div>
     </section>
-  </main>
+    </main>
+  </div>
 </Layout>

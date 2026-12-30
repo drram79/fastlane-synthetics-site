@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fastlanesynthetics.com/sitemap.xml
+Sitemap: https://fastlanesynthetics.com/sitemap-index.xml

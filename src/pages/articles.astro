@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import imgamsoilbackgroundarticles from '../assets/amsoilbackgroundarticles.png';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 ---
@@ -13,8 +15,8 @@ import SiteHeader from '../components/SiteHeader.astro';
     <main>
 
     <section class="relative overflow-hidden bg-slate-900">
-      <img
-        src="/amsoilbackgroundarticles.png"
+      <Image
+        src={imgamsoilbackgroundarticles} width={1200} loading="eager"
         alt="AMSOIL articles background"
         class="absolute inset-0 h-full w-full object-cover object-[center_55%] opacity-75"
       />

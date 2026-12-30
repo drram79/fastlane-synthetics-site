@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import imgAMSOILbackground1 from '../assets/AMSOIL-background1.png';
 import Layout from '../layouts/Layout.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 ---
@@ -14,8 +16,8 @@ import SiteHeader from '../components/SiteHeader.astro';
 
     <section class="relative overflow-hidden bg-slate-900">
       <div class="absolute inset-0">
-        <img
-          src="/AMSOIL-background1.png"
+        <Image
+          src={imgAMSOILbackground1} width={1000} loading="eager"
           alt="Truck on mountain road"
           class="h-full w-full object-cover object-center opacity-75"
         />

@@ -1,4 +1,7 @@
 ---
+import { Image } from 'astro:assets';
+import imgamsoillogo from '../assets/amsoil-logo.png';
+import imglogo from '../assets/logo.jpg';
 const { currentPath = "/" } = Astro.props;
 
 const navLinkClass = (href) =>
@@ -10,11 +13,9 @@ const navLinkClass = (href) =>
 <div class="bg-[#07142b] text-white">
   <div class="mx-auto flex max-w-7xl items-center justify-center px-6 py-3 md:px-10">
     <div class="flex items-center gap-3">
-      <img
-        src="/amsoil-logo.png"
+      <Image
+        src={imgamsoillogo} width={300} loading="eager"
         alt="AMSOIL logo"
-        width="180"
-        height="40"
         class="h-10 w-auto object-contain"
       />
       <span class="text-sm font-bold uppercase tracking-[0.18em] text-white md:text-base">
@@ -38,8 +39,8 @@ const navLinkClass = (href) =>
 <header class="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
   <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-10">
     <a href="/" class="flex items-center">
-      <img
-        src="/logo.jpg"
+      <Image
+        src={imglogo} width={192} loading="eager"
         alt="Fastlane Synthetics logo"
         class="h-20 w-auto object-contain md:h-24"
       />

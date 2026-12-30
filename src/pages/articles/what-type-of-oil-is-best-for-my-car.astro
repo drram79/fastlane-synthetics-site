@@ -1,4 +1,7 @@
 ---
+import { Image } from 'astro:assets';
+import imgamsoilbackgroundarticles from '../../assets/amsoilbackgroundarticles.png';
+import imgarticlefirst from '../../assets/article-first.png';
 import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 ---
@@ -14,8 +17,8 @@ import SiteHeader from '../../components/SiteHeader.astro';
 
     <section class="relative overflow-hidden bg-slate-900">
       <div class="absolute inset-0">
-        <img
-          src="/amsoilbackgroundarticles.png"
+        <Image
+          src={imgamsoilbackgroundarticles} width={1200} loading="eager"
           alt="AMSOIL oil guidance background"
           class="h-full w-full object-cover object-[center_55%] opacity-40"
         />
@@ -90,8 +93,8 @@ import SiteHeader from '../../components/SiteHeader.astro';
 
 
                   <figure class="mx-auto mt-10 max-w-xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
-            <img
-              src="/article-first.png"
+            <Image
+              src={imgarticlefirst} width={720} loading="lazy"
               alt="Comparison of 5W-20, 5W-30, and 10W-30 motor oil"
               class="w-full h-auto"
             />

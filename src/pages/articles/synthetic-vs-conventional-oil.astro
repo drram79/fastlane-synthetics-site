@@ -1,4 +1,7 @@
 ---
+import { Image } from 'astro:assets';
+import imgArticleFullSynthetic1 from '../../assets/ArticleFullSynthetic1.png';
+import imgArticleFullSyntheticPic2 from '../../assets/ArticleFullSyntheticPic2.png';
 import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 
@@ -65,8 +68,8 @@ const pageDescription =
         </div>
 
         <figure class="mx-auto mt-10 max-w-2xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
-          <img
-            src="/ArticleFullSynthetic1.png"
+          <Image
+            src={imgArticleFullSynthetic1} width={1000} loading="eager"
             alt="Full synthetic motor oil being poured into an engine"
             class="h-auto w-full"
           />
@@ -199,8 +202,8 @@ const pageDescription =
 
           <section>
             <figure class="mx-auto -mt-4 max-w-2xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
-            <img
-              src="/ArticleFullSyntheticPic2.png"
+            <Image
+              src={imgArticleFullSyntheticPic2} width={1000} loading="lazy"
               alt="Synthetic motor oil product image for article comparison section"
               class="h-auto w-full"
             />

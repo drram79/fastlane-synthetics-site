@@ -1,0 +1,44 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+---
+
+<Layout
+  title="Page Not Found | Fastlane Synthetics"
+  description="This page could not be found. Return to Fastlane Synthetics or browse our articles."
+>
+  <SiteHeader currentPath="/404" />
+
+  <main class="min-h-screen bg-white px-6 py-20 text-slate-900">
+    <div class="mx-auto max-w-3xl text-center">
+      <p class="text-sm font-bold uppercase tracking-widest text-[#005baa]">
+        Error 404
+      </p>
+
+      <h1 class="mt-4 text-4xl font-black text-[#13233d]">
+        Page not found
+      </h1>
+
+      <p class="mt-6 text-lg leading-8 text-slate-600">
+        Sorry, we couldn’t find that page. It may have moved,
+        or the address may be incorrect.
+      </p>
+
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a
+          href="/"
+          class="rounded-xl bg-[#ef1c25] px-6 py-3 font-bold text-white"
+        >
+          Back to Home
+        </a>
+
+        <a
+          href="/articles/"
+          class="rounded-xl bg-[#005baa] px-6 py-3 font-bold text-white"
+        >
+          Browse Articles
+        </a>
+      </div>
+    </div>
+  </main>
+</Layout>

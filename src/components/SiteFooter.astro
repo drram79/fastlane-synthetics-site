@@ -1,4 +1,5 @@
 ---
+import { AMSOIL_LINKS } from '../config/site';
 import { Image } from 'astro:assets';
 import imglogo from '../assets/logo.jpg';
 ---
@@ -24,7 +25,9 @@ import imglogo from '../assets/logo.jpg';
 
             <div class="mt-6 flex flex-col gap-4 sm:flex-row">
               <a
-                href="/how-to-order/"
+                href={AMSOIL_LINKS.storeHome}
+                target="_blank"
+                rel="noopener noreferrer"
                 class="inline-flex items-center justify-center rounded-xl bg-[#ef1c25] px-6 py-4 text-base font-bold text-white transition hover:bg-[#d8151d]"
               >
                 Shop AMSOIL

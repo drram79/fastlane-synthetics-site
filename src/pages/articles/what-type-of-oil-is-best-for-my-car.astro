@@ -1,4 +1,5 @@
 ---
+import { AMSOIL_LINKS } from '../../config/site';
 import { Image } from 'astro:assets';
 import imgamsoilbackgroundarticles from '../../assets/amsoilbackgroundarticles.png';
 import imgarticlefirst from '../../assets/article-first.png';
@@ -197,7 +198,7 @@ import SiteHeader from '../../components/SiteHeader.astro';
               </a>
 
               <a
-                href="https://www.amsoil.com/guides/?zo=5039461"
+                href={AMSOIL_LINKS.productGuide}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center justify-center rounded-xl bg-[#ef1c25] px-8 py-4 text-base font-bold text-white transition hover:bg-[#d8151d]"

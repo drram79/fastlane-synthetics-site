@@ -28,6 +28,14 @@ import SiteHeader from '../components/SiteHeader.astro';
         </div> 
 
         <div class="mt-12 max-w-3xl">
+          <p id="form-sent" role="status" hidden class="mb-6 rounded-xl border border-green-300 bg-green-50 px-6 py-4 text-base font-semibold text-green-900">
+            Thanks, your message has been sent. We'll reply by email as soon as we can.
+          </p>
+          <script is:inline>
+            if (new URLSearchParams(window.location.search).get("sent") === "1") {
+              document.getElementById("form-sent").hidden = false;
+            }
+          </script>
           <form
             action="https://api.web3forms.com/submit"
             method="POST"
@@ -47,7 +55,7 @@ import SiteHeader from '../components/SiteHeader.astro';
             <input
               type="hidden"
               name="redirect"
-              value="https://fastlanesynthetics.com/contact?sent=1"
+              value="https://fastlanesynthetics.com/contact/?sent=1"
             />
             <input
               type="checkbox"

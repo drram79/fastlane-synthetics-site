@@ -8,3 +8,5 @@ export const AMSOIL_LINKS = {
   productGuide: amsoil('/guides/'),
   preferredCustomer: amsoil('/offers/pc/'),
 };
+
+export const GA_MEASUREMENT_ID = 'G-7DN7RGQS49';

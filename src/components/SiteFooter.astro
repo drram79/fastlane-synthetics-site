@@ -1,5 +1,5 @@
 ---
-import { AMSOIL_LINKS, BUSINESS } from '../config/site';
+import { AMSOIL_LINKS, BUSINESS, DISCLOSURE } from '../config/site';
 import { Image } from 'astro:assets';
 import imglogo from '../assets/logo.jpg';
 ---
@@ -61,12 +61,14 @@ import imglogo from '../assets/logo.jpg';
               <a href="/how-to-order/" class="transition hover:text-white">How to Order</a>
               <a href="/articles/" class="transition hover:text-white">Articles</a>
               <a href="/contact/" class="transition hover:text-white">Contact</a>
+              <a href="/privacy-policy/" class="transition hover:text-white">Privacy Policy</a>
             </div>
           </div>
         </div>
 
         <div class="mt-12 border-t border-white/10 pt-6 text-sm text-slate-400">
-          © 2026 Fastlane Synthetics. Independent AMSOIL Dealer.
+          <p>{DISCLOSURE}</p>
+          <p class="mt-2">© 2026 Fastlane Synthetics. Independent AMSOIL Dealer.</p>
         </div>
       </div>
 </footer>

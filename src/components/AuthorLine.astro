@@ -1,0 +1,8 @@
+---
+import { AUTHOR } from '../config/site';
+const { name = AUTHOR.name, class: className = 'text-slate-600' } = Astro.props;
+---
+
+<p class={`mt-4 text-sm font-semibold ${className}`}>
+  By <a href="/about/" class="underline underline-offset-2">{name}</a>
+</p>

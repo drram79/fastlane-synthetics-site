@@ -5,6 +5,8 @@ import imgamsoilbackgroundarticles from '../../assets/amsoilbackgroundarticles.p
 import imgarticlefirst from '../../assets/article-first.png';
 import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
+import AuthorLine from '../../components/AuthorLine.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
 ---
 
 <Layout
@@ -40,6 +42,8 @@ import SiteHeader from '../../components/SiteHeader.astro';
             If you’ve ever stood in front of a shelf of oil bottles and felt lost, you’re not alone.
             Labels, numbers, and big claims can make a simple choice feel more complicated than it needs to be.
           </p>
+
+          <AuthorLine class="text-slate-200" />
         </div>
       </div>
     </section>
@@ -207,6 +211,8 @@ import SiteHeader from '../../components/SiteHeader.astro';
               </a>
             </div>
           </section>
+
+          <AuthorBox />
         </div>
       </div>
     </section>

@@ -4,6 +4,8 @@ import imgArticleFullSynthetic1 from '../../assets/ArticleFullSynthetic1.png';
 import imgArticleFullSyntheticPic2 from '../../assets/ArticleFullSyntheticPic2.png';
 import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
+import AuthorLine from '../../components/AuthorLine.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
 
 const pageTitle =
   "Synthetic vs Conventional Oil: Which One Is Better for Your Engine? | Fastlane Synthetics";
@@ -42,6 +44,8 @@ const pageDescription =
             This guide cuts through that noise and focuses on what actually changes under
             the hood.
           </p>
+
+          <AuthorLine />
 
           <dl class="mt-6 grid gap-4 text-sm font-semibold text-slate-600 md:grid-cols-3">
             <div>
@@ -397,6 +401,8 @@ const pageDescription =
               </a>
             </div>
           </section>
+
+          <AuthorBox />
         </div>
       </div>
     </section>

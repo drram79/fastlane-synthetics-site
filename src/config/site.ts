@@ -10,3 +10,8 @@ export const AMSOIL_LINKS = {
 };
 
 export const GA_MEASUREMENT_ID = 'G-7DN7RGQS49';
+
+export const BUSINESS = {
+  name: 'Fastlane Synthetics',
+  areaServed: 'USA',
+};

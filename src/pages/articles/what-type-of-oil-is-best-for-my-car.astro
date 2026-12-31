@@ -7,6 +7,14 @@ import Layout from '../../layouts/Layout.astro';
 import SiteHeader from '../../components/SiteHeader.astro';
 import AuthorLine from '../../components/AuthorLine.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
+
+const publishedDate = '2026-06-15';
+const updatedDate = '2026-06-15';
+
+const formatDate = (d: string) =>
+  new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', {
+    year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
+  });
 ---
 
 <Layout
@@ -44,6 +52,10 @@ import AuthorBox from '../../components/AuthorBox.astro';
           </p>
 
           <AuthorLine class="text-slate-200" />
+
+          <p class="mt-1 text-sm font-semibold text-slate-200">
+            Published <time datetime={publishedDate}>{formatDate(publishedDate)}</time> · Updated <time datetime={updatedDate}>{formatDate(updatedDate)}</time>
+          </p>
         </div>
       </div>
     </section>

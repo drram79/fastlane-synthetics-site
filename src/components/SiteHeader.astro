@@ -1,4 +1,5 @@
 ---
+import { OFFER } from '../config/site';
 import { AMSOIL_LINKS } from '../config/site';
 import { Image } from 'astro:assets';
 import imgamsoillogo from '../assets/amsoil-logo.png';
@@ -33,7 +34,7 @@ const navLinkClass = (href) =>
   class="block bg-[#005baa] px-4 py-2 text-center transition hover:bg-[#004a8c]"
 >
   <p class="text-sm font-semibold text-white">
-    Free shipping on orders more than $100. Save up to 25% as a Preferred Customer.
+    {OFFER.topBar}
   </p>
 </a>
 
@@ -61,7 +62,7 @@ const navLinkClass = (href) =>
       rel="noopener noreferrer"
       class="hidden rounded-xl bg-[#005baa] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#004a8c] md:inline-flex md:items-center md:justify-center"
     >
-      Save Up to 25%
+      {OFFER.button}
     </a>
   </div>
 </header>

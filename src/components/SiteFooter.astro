@@ -1,5 +1,5 @@
 ---
-import { AMSOIL_LINKS } from '../config/site';
+import { AMSOIL_LINKS, BUSINESS } from '../config/site';
 import { Image } from 'astro:assets';
 import imglogo from '../assets/logo.jpg';
 ---
@@ -43,10 +43,13 @@ import imglogo from '../assets/logo.jpg';
           </div>
 
           <div>
-            <h3 class="text-lg font-black">Fastlane Synthetics</h3>
+            <h3 class="text-lg font-black">{BUSINESS.name}</h3>
             <p class="mt-4 leading-8 text-slate-300">
               Your trusted independent AMSOIL dealer serving customers with clear product guidance
               and support.
+            </p>
+            <p class="mt-2 leading-8 text-slate-300">
+              Serving customers across the {BUSINESS.areaServed}.
             </p>
           </div>
 

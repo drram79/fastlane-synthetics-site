@@ -1,4 +1,5 @@
 ---
+import { OFFER } from '../config/site';
 import { AMSOIL_LINKS } from '../config/site';
 import { Image } from 'astro:assets';
 import imgAMSOILbackground1 from '../assets/AMSOIL-background1.png';
@@ -158,7 +159,7 @@ import SiteHeader from '../components/SiteHeader.astro';
                 rel="noopener noreferrer"
                 class="inline-flex items-center justify-center rounded-xl bg-[#ef1c25] px-8 py-4 text-base font-bold text-white transition hover:bg-[#004a8c]"
               >
-                Save Up to 25%
+                {OFFER.button}
               </a>
             </div>
           </div>

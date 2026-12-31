@@ -24,3 +24,9 @@ export const AUTHOR = {
 
 export const DISCLOSURE =
   'Fastlane Synthetics is an independent AMSOIL Dealer. Links to AMSOIL.com may earn us a commission at no extra cost to you.';
+
+export const OFFER = {
+  topBar:
+    'Free shipping on orders of $100 or more. Save approximately 25% off retail as a Preferred Customer.',
+  button: 'Save About 25%',
+};

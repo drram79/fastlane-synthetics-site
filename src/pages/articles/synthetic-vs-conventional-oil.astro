@@ -7,6 +7,14 @@ import SiteHeader from '../../components/SiteHeader.astro';
 import AuthorLine from '../../components/AuthorLine.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 
+const publishedDate = '2026-07-10';
+const updatedDate = '2026-07-10';
+
+const formatDate = (d: string) =>
+  new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', {
+    year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC',
+  });
+
 const pageTitle =
   "Synthetic vs Conventional Oil: Which One Is Better for Your Engine? | Fastlane Synthetics";
 const pageDescription =
@@ -47,7 +55,7 @@ const pageDescription =
 
           <AuthorLine />
 
-          <dl class="mt-6 grid gap-4 text-sm font-semibold text-slate-600 md:grid-cols-3">
+          <dl class="mt-6 grid gap-4 text-sm font-semibold text-slate-600 md:grid-cols-4">
             <div>
               <dt class="text-xs uppercase tracking-[0.18em] text-slate-500">
                 Estimated reading time
@@ -64,9 +72,16 @@ const pageDescription =
 
             <div>
               <dt class="text-xs uppercase tracking-[0.18em] text-slate-500">
+                Published
+              </dt>
+              <dd class="mt-1"><time datetime={publishedDate}>{formatDate(publishedDate)}</time></dd>
+            </div>
+
+            <div>
+              <dt class="text-xs uppercase tracking-[0.18em] text-slate-500">
                 Updated
               </dt>
-              <dd class="mt-1">2026</dd>
+              <dd class="mt-1"><time datetime={updatedDate}>{formatDate(updatedDate)}</time></dd>
             </div>
           </dl>
         </div>
